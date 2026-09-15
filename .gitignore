@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+plant_data/
+plant_data_split/
+.DS_Store
